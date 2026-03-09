@@ -224,7 +224,7 @@ export default function PlaceDetailsPage() {
                     <button className="w-full flex items-center justify-between p-4 rounded-xl bg-slate-50 border border-slate-100 hover:border-[#137fec]/50 transition-colors group">
                       <div className="flex items-center gap-3">
                         <div className="size-10 bg-white rounded-lg flex items-center justify-center text-[#137fec] border border-slate-200">
-                          <span className="material-symbols-outlined">call</span>
+                          <span className="material-symbols-outlined">Call</span>
                         </div>
                         <div className="text-left">
                           <p className="text-xs text-slate-500 font-bold uppercase tracking-wider">Call Business</p>
@@ -236,7 +236,7 @@ export default function PlaceDetailsPage() {
                     <button className="w-full flex items-center justify-between p-4 rounded-xl bg-slate-50 border border-slate-100 hover:border-[#137fec]/50 transition-colors group">
                       <div className="flex items-center gap-3">
                         <div className="size-10 bg-white rounded-lg flex items-center justify-center text-[#137fec] border border-slate-200">
-                          <span className="material-symbols-outlined">globe</span>
+                          <span className="material-symbols-outlined">Globe</span>
                         </div>
                         <div className="text-left">
                           <p className="text-xs text-slate-500 font-bold uppercase tracking-wider">Website</p>
@@ -300,7 +300,7 @@ export default function PlaceDetailsPage() {
                     <span className="material-symbols-outlined">celebration</span>
                   </div>
                   <h4 className="font-bold text-[#137fec] mb-1">Weekly Special</h4>
-                  <p className="text-sm text-slate-600">Join us for Lobster Night every Thursday evening. Reservations required.</p>
+                  <p className="text-sm text-slate-600">Join us for Lobster Night every Thursday evening. Reservations are now opened and also strictly required.</p>
                 </div>
               </aside>
             </div>

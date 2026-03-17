@@ -1,4 +1,6 @@
+import Link from "next/link";
 import React from 'react';
+import { places } from "@/data/places";
 
 export default function SearchPage() {
   return (
